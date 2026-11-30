@@ -1,0 +1,7 @@
+name = "max789-api-md5"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "KV_MAX789_MD5"
+id = "21d6a3dc29084094abf97f470a61acbe"
